@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@500;600;700&family=Dancing+Script:wght@500&family=Permanent+Marker&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="device">
+        <i class="cam"></i>
+
+        <div id="app">
+            <aside class="rail">
+                <div class="brand">
+                    <img src="img/brch-logo.png" alt="">
+                    <div>
+                        <b>Street Deal</b>
+                        <small>Buy and sell face to face</small>
+                    </div>
+                </div>
+
+                <div class="divider"></div>
+
+                <ol class="steps" id="steps"></ol>
+
+                <button id="btn-board">
+                    <svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></svg>
+                    <b>Leaderboard</b>
+                    <i>TOP 35</i>
+                </button>
+
+                <div class="who" id="who"></div>
+
+                <button id="btn-close">
+                    <kbd>ESC</kbd>
+                    <span id="close-label">Close</span>
+                </button>
+            </aside>
+
+            <section class="workspace">
+                <main class="stage" id="main"></main>
+            </section>
+        </div>
+    </div>
+
+    <div id="pay">
+        <div class="cash">
+            <svg viewBox="0 0 92 74">
+                <defs>
+                    <linearGradient id="bill-face" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0" stop-color="#2a8a9e"/>
+                        <stop offset="1" stop-color="#0f4855"/>
+                    </linearGradient>
+                    <linearGradient id="seal-face" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0" stop-color="#fff1c9"/>
+                        <stop offset=".5" stop-color="#d9b56d"/>
+                        <stop offset="1" stop-color="#94702f"/>
+                    </linearGradient>
+                </defs>
+                <g class="b1">
+                    <rect x="10" y="30" width="62" height="34" rx="4" fill="#0c3d48"/>
+                </g>
+                <g class="b2">
+                    <rect x="14" y="22" width="62" height="34" rx="4" fill="#135D6E"/>
+                </g>
+                <g class="b3">
+                    <rect x="18" y="14" width="62" height="34" rx="4" fill="url(#bill-face)"/>
+                    <rect x="22" y="18" width="54" height="26" rx="2.5" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="1"/>
+                    <circle cx="49" cy="31" r="8.5" fill="rgba(0,0,0,.18)"/>
+                    <text x="49" y="35.5" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="12" font-weight="700" fill="#e9d6a6">$</text>
+                    <rect x="18" y="14" width="62" height="5" rx="2.5" fill="rgba(255,255,255,.12)"/>
+                </g>
+                <g class="seal">
+                    <circle cx="72" cy="54" r="13" fill="url(#seal-face)"/>
+                    <circle cx="72" cy="54" r="13" fill="none" stroke="rgba(110,80,30,.35)" stroke-width="2"/>
+                    <path d="M66.5 54.5l3.8 3.6 7.2-7.6" fill="none" stroke="#4d3812" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+            </svg>
+        </div>
+
+        <span id="pay-title"></span>
+        <div id="pay-amount"></div>
+
+        <div class="pay-rows">
+            <div><span>Method</span><b id="pay-method"></b></div>
+            <div><span>Time</span><b id="pay-time"></b></div>
+            <div><span>Status</span><span class="ok">Completed</span></div>
+        </div>
+
+        <i class="pay-timer"></i>
+    </div>
+
+    <div id="fight">
+        <div class="fight">
+            <small id="fight-sub"></small>
+            <div id="fight-word"></div>
+            <div class="stroke">
+                <svg viewBox="0 0 150 16" preserveAspectRatio="none"><path d="M4 11c22-5 48-7 74-6 24 1 46 3 68-2"/></svg>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
